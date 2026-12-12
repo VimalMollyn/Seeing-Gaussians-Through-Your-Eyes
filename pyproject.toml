@@ -12,3 +12,6 @@ include = ["eyenerf*"]
 
 [project.entry-points.'nerfstudio.method_configs']
 eyenerf = 'eyenerf.eyenerf_config:eyenerf_method'
+cornea-splat = 'eyenerf.cornea_splat_config:cornea_splat_method'
+cornea-spaghetti = 'eyenerf.cornea_spaghetti_config:cornea_spaghetti_method'
+cornea-nerf = 'eyenerf.cornea_nerf_config:cornea_nerf_method'

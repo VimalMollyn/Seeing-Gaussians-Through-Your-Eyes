@@ -1,6 +1,7 @@
-# The Radiance Field in an Eye
-Our codebase is built on top of Nerfstudio 1.0.2. Our installation process will install Nerfstudio automatically and install our method as an extension of Nerfstudio 
+# Seeing Gaussians Through your Eyes
+We build on top of the amazing work by Alzayer and Zhang et al. Please check out [their work](https://github.com/HadiZayer/eyenerf)! 
 
+The rest of the README is forked from [their repo](https://github.com/HadiZayer/eyenerf). 
 ## Environment Installation
 - Ensure that CUDA is available. This code has been verified to work with CUDA 11.8. 
 - Run `conda env create -f environment.yml -v` in your terminal to generate the initial environment. 
